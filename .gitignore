@@ -1,0 +1,9 @@
+# Installed packages: anyone can recreate them with "npm install"
+node_modules/
+
+# Orders are created while the app runs. They are data, not code.
+backend/data/orders.json
+
+# Secrets and logs never go into Git
+.env
+*.log

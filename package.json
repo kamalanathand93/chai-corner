@@ -1,0 +1,13 @@
+{
+  "name": "chai-corner",
+  "version": "1.0.0",
+  "description": "A tiny café ordering app for practising Git and GitHub",
+  "private": true,
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

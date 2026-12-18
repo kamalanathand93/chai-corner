@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chai Corner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Chai Corner</h1>
+    <p>Fresh chai and snacks, made to order.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Menu</h2>
+      <ul id="menu"></ul>
+    </section>
+
+    <section>
+      <h2>Place an order</h2>
+      <form id="order-form">
+        <label>Your name <input id="name" required maxlength="40"></label>
+        <label>Item <select id="item"></select></label>
+        <label>Quantity <input id="quantity" type="number" min="1" max="20" value="1"></label>
+        <button type="submit">Order</button>
+        <p id="message"></p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Recent orders</h2>
+      <ul id="orders"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
