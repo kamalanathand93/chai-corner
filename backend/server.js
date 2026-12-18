@@ -64,7 +64,10 @@ app.post('/api/orders', (req, res) => {
   writeJson(ORDERS_FILE, orders);
   res.status(201).json(order);
 });
-
+// GET /api/specials -> today's special
+app.get('/api/specials', (req, res) => {
+  res.json({ name: 'Kulhad Chai', price: 40, note: 'Served in a clay cup' });
+});
 app.listen(PORT, () => {
   console.log(`Chai Corner is running at http://localhost:${PORT}`);
 });
