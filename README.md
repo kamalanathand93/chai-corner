@@ -22,3 +22,4 @@ Then open http://localhost:3000
 | GET    | /api/orders   | List orders, newest first |
 | POST   | /api/orders   | Place an order: `{ "name": "Asha", "itemId": 1, "quantity": 2 }` |
 Tip: run a second copy with PORT=3001 npm start
+API: GET /api/specials returns today's special
