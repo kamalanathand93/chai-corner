@@ -1,5 +1,6 @@
 [
-  { "id": 1, "name": "Masala Chai", "price": 30 },
+  { "id": 1, "name": "Masala Chai", "price": 35 },
+>>>>>>> bd721f22b97b499099f261c3e4df3400df02a37e
   { "id": 2, "name": "Cutting Chai", "price": 20 },
   { "id": 3, "name": "Filter Coffee", "price": 35 },
   { "id": 4, "name": "Samosa", "price": 25 },

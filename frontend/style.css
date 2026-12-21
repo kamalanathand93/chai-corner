@@ -22,6 +22,10 @@ header {
 header h1 { margin: 0; font-size: 36px; }
 header p { margin: 6px 0 0; }
 footer { text-align: center; padding: 20px; color: #6b5a54; }
+<<<<<<< HEAD
+
+=======
+>>>>>>> b194ec997c26f5d76e4979fc5d0c319f79750444
 main {
   max-width: 900px;
   margin: 0 auto;
